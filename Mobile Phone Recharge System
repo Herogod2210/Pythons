@@ -1,0 +1,3 @@
+phone_num = input("Enter your phone number: ")
+recharge_amount = input("Enter your recharge amount:")
+print('phone_num:',phone_num,'recharge_amount:',recharge_amount,'Dollars')
